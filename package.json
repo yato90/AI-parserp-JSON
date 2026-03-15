@@ -1,0 +1,12 @@
+{
+  "name": "text-parser-openai",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "parse": "node parser.js input.txt"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "openai": "^4.0.0"
+  }
+}
